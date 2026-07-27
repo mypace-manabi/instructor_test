@@ -10,32 +10,32 @@
 <main class="app">
 <section id="startScreen" class="screen active"><div class="card">
   <div class="brand"><h1 id="startTitle">インストラクター検定</h1><div id="startLevel" class="subtitle">BRONZE</div></div>
-  <p class="lead">団体名と個人名を入力し、注意事項を確認してから受検を開始してください。</p>
   <div class="info"><div><span>制限時間</span><strong id="timeInfo">15分</strong></div><div><span>合格基準</span><strong id="passInfo">正答率90％以上</strong></div></div>
-  <div class="field"><label for="organization">団体名</label><input id="organization" maxlength="100" autocomplete="organization"></div>
-  <div class="field"><label for="personName">個人名</label><input id="personName" maxlength="100" autocomplete="name"></div>
+  <div class="field"><label for="schoolName">塾名</label><input id="schoolName" maxlength="100" autocomplete="organization"></div>
+  <div class="field"><label for="classroomName">教室名</label><input id="classroomName" maxlength="100"></div>
+  <div class="field"><label for="personName">氏名（フルネーム）</label><input id="personName" maxlength="100" autocomplete="name"></div>
   <button id="startButton" class="primary wide" type="button">受検を開始する</button><div id="startStatus" class="status" aria-live="polite"></div>
 </div></section>
 <section id="testScreen" class="screen">
-  <div class="test-head"><div id="progress" class="progress"></div><button id="answerListButton" class="secondary head-button" type="button">回答リスト</button><div id="timer" class="timer">15:00</div></div>
+  <div class="test-head"><div id="progress" class="progress"></div><button id="answerListButton" class="secondary head-button" type="button">問題一覧</button><div id="timer" class="timer">15:00</div></div>
   <div class="card question-card"><h2 id="questionText" class="question-text"></h2><p id="multipleNote" class="multiple-note"></p><div id="choices" class="choices"></div>
   <div id="unansweredMessage" class="unanswered" aria-live="polite"></div>
-  <div class="nav"><button id="prevButton" class="secondary" type="button">前の問題</button><button id="nextButton" class="primary" type="button">次の問題</button><button id="finishButton" class="danger finish" type="button">採点して試験を終了する</button></div></div>
+  <div class="nav"><button id="prevButton" class="secondary" type="button">前の問題</button><button id="nextButton" class="primary" type="button">次の問題</button><button id="finishButton" class="danger finish" type="button">採点して試検を終了する</button></div></div>
 </section>
 <section id="resultScreen" class="screen"><div class="card">
   <div class="brand"><h1>検定結果</h1><div id="resultLevel" class="subtitle">BRONZE</div></div>
   <div class="result-main"><div id="scoreText" class="score"></div><div id="rateText" class="rate"></div><div id="judgmentText" class="judgment"></div></div>
-  <div class="summary-wrap"><table class="summary"><thead><tr><th>問題</th><th>回答内容</th><th>正誤</th></tr></thead><tbody id="summaryBody"></tbody></table></div>
+  <div class="summary-wrap"><table class="summary"><thead><tr><th>問題</th><th>解答内容</th><th>正誤</th></tr></thead><tbody id="summaryBody"></tbody></table></div>
   <div id="sendState" class="send-state" aria-live="polite"></div>
   <div class="result-actions"><button id="retrySendButton" class="secondary wide" type="button" hidden>結果をもう一度送信</button><button id="restartButton" class="secondary wide" type="button">はじめにもどる</button></div>
   <p class="note">結果画面を表示したとき、Googleスプレッドシートへ結果を自動送信します。</p>
 </div></section>
 </main>
 <div id="answerOverlay" class="overlay" aria-hidden="true"><aside class="drawer" role="dialog" aria-modal="true" aria-labelledby="answerListTitle">
-  <div class="drawer-head"><h2 id="answerListTitle">回答リスト</h2><button id="closeAnswerListButton" class="secondary close" type="button">閉じる</button></div>
+  <div class="drawer-head"><h2 id="answerListTitle">問題一覧</h2><button id="closeAnswerListButton" class="secondary close" type="button">閉じる</button></div>
   <p id="answerSummary" class="answer-summary"></p><div id="answerGrid" class="answer-grid"></div>
-  <div class="legend"><span class="l-answered">回答済み</span><span class="l-unanswered">未回答</span></div>
-  <div class="drawer-actions"><button id="jumpUnansweredButton" class="primary wide" type="button">最初の未回答へ移動</button><button id="drawerFinishButton" class="danger wide" type="button">採点して試験を終了する</button></div>
+  <div class="legend"><span class="l-answered">解答済み</span><span class="l-unanswered">未解答</span></div>
+  <div class="drawer-actions"><button id="jumpUnansweredButton" class="primary wide" type="button">最初の未解答へ移動</button><button id="drawerFinishButton" class="danger wide" type="button">採点して試検を終了する</button></div>
 </aside></div>
 <script src="config.js"></script>
 <script src="app.js"></script>
